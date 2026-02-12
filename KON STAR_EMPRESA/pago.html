@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Pago Online Seguro</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+ <!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">KON STAR</div>
+  <ul class="nav-links">
+    <li><a href="index.html" class="btn">INICIO</a></li>
+  </ul>
+ </nav>
+  <h1><center>🔒 Pago Seguro</center></h1>
+  <div class="checkout-container">
+    <div class="checkout-content">
+
+      <!-- DATOS DE PAGO -->
+      <form class="checkout-form">
+
+        <h2>Datos de la Tarjeta</h2>
+
+        <input type="text" placeholder="Nombre del titular" required>
+                <input type="text" placeholder="Cedula" required>
+
+        <input type="text" placeholder="Número de tarjeta" maxlength="16" required>
+
+        <div class="row">
+          <input type="text" placeholder="MM/AA" required>
+          <input type="text" placeholder="CVV" maxlength="3" required>
+        </div>
+
+        <button type="submit" class="btn-pagar">
+          Pagar ahora
+        </button>
+
+      </form>
+
+     <div class="resumen-compra">
+  <h2>Resumen</h2>
+  <div id="lista-productos"></div>
+  <hr>
+  <p>Subtotal: $<span id="subtotal">0.00</span></p>
+  <p>IVA (15%): $<span id="iva">0.00</span></p>
+  <hr>
+  <h3>Total: $<span id="total">0.00</span></h3>
+</div>
+
+
+    </div>
+
+  </div>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+
+  let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
+  let lista = document.getElementById("lista-productos");
+  let subtotal = 0;
+
+  lista.innerHTML = "";
+
+  carrito.forEach(producto => {
+    let item = document.createElement("p");
+    item.textContent = producto.nombre + " - $" + producto.precio;
+    lista.appendChild(item);
+
+    subtotal += producto.precio;
+  });
+
+  let iva = subtotal * 0.15;
+  let total = subtotal + iva;
+
+  document.getElementById("subtotal").textContent = subtotal.toFixed(2);
+  document.getElementById("iva").textContent = iva.toFixed(2);
+  document.getElementById("total").textContent = total.toFixed(2);
+
+});
+</script>
+
+</body>
+</html>

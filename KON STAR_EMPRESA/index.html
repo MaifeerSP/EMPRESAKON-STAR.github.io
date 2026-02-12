@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+  
+    <title>Mi página web</title>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">KON STAR</div>
+        <ul class="nav-links">
+            <li><a href="#inicio">INICIO</a></li>
+            <li><a href="#servicios">SERVICIOS</a></li>
+            <li><a href="#contacto">CONTACTO</a></li>
+            <li><a href="#acerca">ACERCA DE NOSOTROS</a></li>
+            <li class="cart-container">
+</li>
+        </ul>
+        <button class="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+ <header id="inicio" class="hero-section">
+    <div class="hero-content">
+        <div class="hero-text">
+            <h1>Bienvenido a la empresa KON STAR</h1>
+            <p>Descubre nuestros Tecnologia y más.</p>
+            <a href="#servicios" class="btn-primary">Descubrir Más</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="file:///C:/Users/HP/Downloads/WhatsApp%20Image%202026-02-07%20at%2011.04.50%20PM.jpeg" alt="Bienvenidos a KON STAR">
+        </div>
+    </div>
+</header>
+
+    <main>
+        <section id="servicios" class="cards-container">
+            <h2>Nuestros Servicios</h2>
+            <div class="cards">
+                <div class="card"> 
+                    <h3><a href="celulares.html">CELULARES</a></h3>
+                </div>
+            <div class="card">
+                    <h3><a href="accesorios.html">ACCESORIOS</a></h3>
+                </div>
+                 <div class="card"> 
+                    <h3><a href="servicio-tecnico.html">SERVICIO TÉCNICO</a></h3>
+                </div>
+            </div>
+
+
+        </section>
+        <section id="contacto" class="contact-section">
+            <h2>Contacto</h2>
+            <form id="contact-form" method="POST" action="/send_email">
+                <input type="text" name="nombre" placeholder="Nombre" required>
+                <input type="email" name="correo" placeholder="Correo Electrónico" required>
+                <textarea name="mensaje" placeholder="Mensaje" required></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+        
+       <!-- Contenedor para mensajes flash -->
+       <div id="flash-messages" class="flash-messages"></div>
+       
+        <section id="acerca" class="about-section">
+            <h2>Acerca de Nosotros</h2>
+            <p>Somos una empresa dedicada a brindar las mejores soluciones para ti.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>

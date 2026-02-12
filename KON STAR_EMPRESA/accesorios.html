@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Accesorios</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">KON STAR</div>
+  <ul class="nav-links">
+    <li><a href="index.html" class="btn">INICIO</a></li>
+  </ul>
+</nav>
+
+<!-- BOTÓN FLOTANTE -->
+<div class="cart-float" onclick="toggleCart()">
+  🛒 <span id="cart-count">0</span>
+</div>
+
+<!-- PANEL DEL CARRITO -->
+<div id="cart-panel" class="cart-panel">
+  <div class="cart-header">
+    <h3>Mi carrito</h3>
+    <span class="close-cart" onclick="toggleCart()">✕</span>
+  </div>
+
+  <div id="cart-items" class="cart-items">
+    <p class="empty-cart">Tu carrito está vacío</p>
+  </div>
+
+  <div class="cart-footer">
+    <p>Total: $<span id="cart-total">0.00</span></p>
+    <a href="pago.html" class="btn-checkout">Ir a pagar</a>
+  </div>
+</div>
+
+<h1 class="titulo-categoria">ACCESORIOS </h1>
+
+<div class="productos">
+
+  <div class="producto">
+    <img src="https://m.media-amazon.com/images/I/51EZig0rEAL._AC_SL1500_.jpg" class="img-producto">
+    <h3>BUDS PRO 10 JBL BT</h3>
+    <p>$6.00</p>
+    <button onclick="agregarAlCarrito('BUDS PRO 10 JBL BT', 6.00)">Agregar</button>
+  </div>
+
+  <div class="producto">
+    <img src="https://system.pepezone.ec//files/up/imgProducts/2514_SAMSUNG-GALAXY-BUDS-PRO-NEGRO_520202113451PM.JPG" class="img-producto">
+    <h3>SAM GALAXY BUDS PRO 10</h3>
+    <p>$6.00</p>
+    <button onclick="agregarAlCarrito('SAM GALAXY BUDS PRO 10', 6.00)">Agregar</button>
+  </div>
+
+  <div class="producto">
+    <img src="https://http2.mlstatic.com/D_Q_NP_921097-MLB50076668882_052022-O.webp" class="img-producto">
+    <h3>BUDS SONY BT MG-827</h3>
+    <p>$7.00</p>
+    <button onclick="agregarAlCarrito('BUDS SONY BT MG-827', 7.00)">Agregar</button>
+  </div>
+
+  <div class="producto">
+    <img src="https://www.venprotech.com/wp-content/uploads/2024/04/0160300827.jpeg" class="img-producto">
+    <h3>AIRPODS PRO APPLE AAA</h3>
+    <p>$8.50</p>
+    <button onclick="agregarAlCarrito('AIRPODS PRO APPLE AAA', 8.50)">Agregar</button>
+  </div>
+
+  <div class="producto">
+    <img src="https://http2.mlstatic.com/D_Q_NP_2X_802305-MLA95679505222_102025-P.webp" class="img-producto">
+    <h3>BUDS SAMSUNG BT MG-828</h3>
+    <p>$7.00</p>
+    <button onclick="agregarAlCarrito('BUDS SAMSUNG BT MG-828', 7.00)">Agregar</button>
+  </div>
+
+  <div class="producto">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTV_lbWxDoBkBe2w91pK4tCocYEv21Ha5LhA&s" class="img-producto">
+    <h3>PARLANTE OKOP SPEAKER KP-819</h3>
+    <p>$28.00</p>
+    <button onclick="agregarAlCarrito('PARLANTE OKOP SPEAKER KP-819', 28.00)">Agregar</button>
+  </div>
+
+  <div class="producto">
+    <img src="https://ae01.alicdn.com/kf/Sa178e9bc5f724af4aa88ea7702e954cdE.jpg_960x960.jpg" class="img-producto">
+    <h3>PARLANTE OKOP SPEAKER KP-808</h3>
+    <p>$8.50</p>
+    <button onclick="agregarAlCarrito('PARLANTE OKOP SPEAKER KP-808', 8.50)">Agregar</button>
+  </div>
+
+  <div class="producto">
+    <img src="https://sc04.alicdn.com/kf/H63fcbd343a2d40d4ac2c5962887d69f8l.jpg" class="img-producto">
+    <h3>PARLANTE OKOP SPEAKER KP-569 RGB</h3>
+    <p>$15.50</p>
+    <button onclick="agregarAlCarrito('PARLANTE OKOP SPEAKER KP-569 RGB', 15.50)">Agregar</button>
+  </div>
+  <div class="producto">
+    <img src="https://image.made-in-china.com/365f3j00FjSCIDyGyZbL/M18-R43-Consola-de-juegos-port-til-PRO-reproductor-de-juegos-de-mano-para-ni-os-regalo-para-adultos-novedades.webp" class="img-producto">
+    <h3>CONSOLA GAME M18</h3>
+    <p>$55.00</p>
+    <button onclick="agregarAlCarrito('CONSOLA GAME M18', 55.00)">Agregar</button>
+  </div>
+
+  <div class="producto">
+    <img src="https://http2.mlstatic.com/D_NQ_NP_651557-MLU78452661337_082024-O.webp" class="img-producto">
+    <h3>FUNDA HERMETICA PARA CELULAR</h3>
+    <p>$0.65</p>
+    <button onclick="agregarAlCarrito('FUNDA HERMETICA PARA CELULAR', 0.65)">Agregar</button>
+  </div>
+
+  <div class="producto">
+    <img src="https://web-pro-resources.s3.us-east-2.amazonaws.com/public/original-resources/product/b30f6589-9067-45d2-be1d-f777e47c8398/image/audifono-diadema-bt-tour-one-negro-ccancelacion-ruido_2.jpg" class="img-producto">
+    <h3>AUDIFONO JBL TOUR ONE M2 BT</h3>
+    <p>$7.75</p>
+    <button onclick="agregarAlCarrito('AUDIFONO JBL TOUR ONE M2 BT', 7.75)">Agregar</button>
+  </div>
+
+  <div class="producto">
+    <img src="https://http2.mlstatic.com/D_NQ_NP_949560-MEC93429142002_092025-O.webp" class="img-producto">
+    <h3>POWERBANK YIN YM-23 10000MAH</h3>
+    <p>$4.00</p>
+    <button onclick="agregarAlCarrito('POWERBANK YIN YM-23 10000MAH', 4.00)">Agregar</button>
+  </div>
+
+  <div class="producto">
+    <img src="https://http2.mlstatic.com/D_NQ_NP_796855-MLA94584109549_102025-O.webp" class="img-producto">
+    <h3>POWERBANK OKOP KP-711 10000MAH</h3>
+    <p>$6.50</p>
+    <button onclick="agregarAlCarrito('POWERBANK OKOP KP-711 10000MAH', 6.50)">Agregar</button>
+  </div>
+
+  <div class="producto">
+    <img src="https://digitalsmart.ec/wp-content/uploads/2024/01/AUDIFONOS-BLUETOOTH-JBL-TUNE-230NC-NEGRO-3.png" class="img-producto">
+    <h3>AUDIFONO JBL TUNE 230 BT</h3>
+    <p>$7.75</p>
+    <button onclick="agregarAlCarrito('AUDIFONO JBL TUNE 230 BT', 7.75)">Agregar</button>
+  </div>
+
+  <div class="producto">
+    <img src="https://m.media-amazon.com/images/I/51frtI82wQL._AC_UF894,1000_QL80_.jpg" class="img-producto">
+    <h3>ADAPTADOR CARRO YIN 120W YB-CC16</h3>
+    <p>$2.75</p>
+    <button onclick="agregarAlCarrito('ADAPTADOR CARRO YIN 120W YB-CC16', 2.75)">Agregar</button>
+  </div>
+
+  <div class="producto">
+    <img src="https://http2.mlstatic.com/D_NQ_NP_949138-MLA84239166060_052025-O.webp" class="img-producto">
+    <h3>CARGADOR XIAOMI 120W TIPO C AAA</h3>
+    <p>$5.50</p>
+    <button onclick="agregarAlCarrito('CARGADOR XIAMI 120W TIPO C AAA', 5.50)">Agregar</button>
+  </div>
+  <div class="producto">
+    <img src="https://cyberonline.ec/2782-large_default/microfono-tc-wireless-k9.jpg" class="img-producto">
+    <h3>MICROFONO TC/LIGTHING F18</h3>
+    <p>$8.00</p>
+    <button onclick="agregarAlCarrito('MICROFONO TC/LIGTHING F18', 8.00)">Agregar</button>
+  </div>
+
+  <div class="producto">
+    <img src="https://http2.mlstatic.com/D_NQ_NP_796855-MLA94584109549_102025-O.webp" class="img-producto">
+    <h3>MICROFONO BT K9 TIPO IPH</h3>
+    <p>$4.75</p>
+    <button onclick="agregarAlCarrito('MICROFONO BT K9 TIPO IPH', 4.75)">Agregar</button>
+  </div>
+
+  <div class="producto">
+    <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQGc28hbcqY56HtgJVOkuc2d3sjtZS5VXBuAk_2O8i6YewUtlBfvL9HoiSqsUqN3knynzObvT8f8xHZLF4BLCLpe_JOeB6_0DFhipJVnhSXZ8GBAJaft2FQaU8Q6i46VgJrbpxsa68&usqp=CAc" class="img-producto">
+    <h3>MICROFONO TIPO C SX21</h3>
+    <p>$9.00</p>
+    <button onclick="agregarAlCarrito('MICROFONO TIPO C SX21', 9.00)">Agregar</button>
+  </div>
+
+  <!-- PROTECTORES -->
+  <div class="producto">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3PlhNdLh3pV44IbfHcjSKmBCDbZWlcbFJIA&s" class="img-producto">
+    <h3>PROTECTOR CASE 360 AIRPODS 4</h3>
+    <p>$3.00</p>
+    <button onclick="agregarAlCarrito('PROTECTOR CASE 360 AIRPODS 4', 3.00)">Agregar</button>
+  </div>
+
+  <div class="producto">
+    <img src="https://i5.walmartimages.com/seo/MATEPROX-AirPods-Pro-2-Case-Silicone-AirPods-Pro-2nd-Gen-2022-Cover-with-Keychain-Handstrap-Midnight-Blue_6b30372d-eefc-4f66-aced-6c3bab66a385.e90e945f583d22276c0ebf9ec2dcd828.jpeg" class="img-producto">
+    <h3>PROTECTOR CASE 360 AIR PRO 2</h3>
+    <p>$3.00</p>
+    <button onclick="agregarAlCarrito('PROTECTOR CASE 360 AIR PRO 2', 3.00)">Agregar</button>
+  </div>
+
+</div>
+
+<!-- JAVASCRIPT -->
+<script src="carrito.js"></script>
+
+
+</body>
+
+</html>

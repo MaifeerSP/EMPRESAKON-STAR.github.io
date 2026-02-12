@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Celulares</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">KON STAR</div>
+  <ul class="nav-links">
+    <li><a href="index.html" class="btn">INICIO</a></li>
+  </ul>
+</nav>
+
+<!-- BOTÓN FLOTANTE -->
+<div class="cart-float" onclick="toggleCart()">
+  🛒 <span id="cart-count">0</span>
+</div>
+
+<!-- PANEL DEL CARRITO -->
+<div id="cart-panel" class="cart-panel">
+  <div class="cart-header">
+    <h3>Mi carrito</h3>
+    <span class="close-cart" onclick="toggleCart()">✕</span>
+  </div>
+
+  <div id="cart-items" class="cart-items">
+    <p class="empty-cart">Tu carrito está vacío</p>
+  </div>
+
+  <div class="cart-footer">
+    <p>Total: $<span id="cart-total">0.00</span></p>
+    <a href="pago.html" class="btn-checkout">Ir a pagar</a>
+  </div>
+</div>
+
+<h1 class="titulo-categoria">📱 CELULARES</h1>
+
+<div class="productos">
+
+  <div class="producto">
+    
+    <img src="https://mobilestore.ec/wp-content/uploads/2025/03/Samsung-Galaxy-A56-5G-Lightgray-Mobile-Store-Ecuador.jpg.webp" alt="Galaxy A56 5G Samsung" class="img-producto">
+    <h3>Galaxy A56 5G Samsung</h3>
+    <p>$415</p>
+    <button onclick="agregarAlCarrito('Galaxy A56 5G Samsung', 415)">Agregar</button>
+  </div>
+    <div class="producto">
+    <img src="https://crecos.vtexassets.com/arquivos/ids/343013-800-auto?v=638907893866770000&width=800&height=auto&aspect=true" alt="Samsung Galaxy S25 Ultra 5G" class="img-producto">
+    <h3>Samsung Galaxy S25 Ultra 5G</h3>
+    <p>$1100</p>
+    <button onclick="agregarAlCarrito('Samsung Galaxy S25 Ultra 5G', 1100)">Agregar</button>
+  </div>
+    <div class="producto">
+    <img src="https://unitystores.vtexassets.com/arquivos/ids/201917-1600-1600?v=638458624604700000&width=1600&height=1600&aspect=true" alt="Samsung Galaxy S24 FE 5G" class="img-producto">
+    <h3>Samsung Galaxy S24 FE 5G</h3>
+    <p>$600</p>
+    <button onclick="agregarAlCarrito('Samsung Galaxy S24 FE 5G', 600)">Agregar</button>
+  </div>
+    <div class="producto">
+    <img src="https://http2.mlstatic.com/D_NQ_NP_2X_702999-MLU77500507442_072024-F.webp" alt="Samsung Galaxy A55 5G" class="img-producto">
+    <h3>Samsung Galaxy A55 5G</h3>
+    <p>$367.99 </p>
+    <button onclick="agregarAlCarrito('Samsung Galaxy A55 5G', 367.99 )">Agregar</button>
+  </div>
+</hr>
+    <div class="producto">
+    <img src="https://http2.mlstatic.com/D_Q_NP_760491-MLA99934528407_112025-O.webp" alt="Samsung Galaxy S23 Ultra" class="img-producto">
+    <h3>Samsung Galaxy S23 Ultra</h3>
+    <p>$673.98</p>
+    <button onclick="agregarAlCarrito('Samsung Galaxy S23 Ultra', 673.98)">Agregar</button>
+  </div>
+
+  <div class="producto">
+     <img src="https://tienda.movistar.com.ec/media/catalog/product/cache/d730591e49ae7d4a1adb9133c8cae915/s/a/samsung-a15-azul-doble.png" alt="Samsung Galaxy A15 " class="img-producto">
+    <h3>Samsung Galaxy A15</h3>
+    <p>$185</p>
+    <button onclick="agregarAlCarrito('Samsung Galaxy A15', 185)">Agregar</button>
+  </div>
+<div class="producto">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJiep9nmvXEzR8lql6xZXp12jRMMvu_IbEGA&s" alt="Samsung Galaxy A16" class="img-producto">
+    <h3>Samsung Galaxy A16</h3>
+    <p>$165,00</p>
+    <button onclick="agregarAlCarrito('Samsung Galaxy A16', 165.00)">Agregar</button>
+  </div>
+
+  <div class="producto">
+     <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSBsaPE1Hv1NH4mHKmB5UrFanInn5MiU7G7FQim7wtqvXzHj2EfErWeIRuBvJ8QwS5lWLWbsjLB5i1q1-l1S5837bZiQ_C2FsrXtqQiXqw9K8LmmKm8GtLiPUejbYn92oXub1phSv8&usqp=CAc" alt="samsung galaxy A36 5g" class="img-producto">
+    <h3>samsung galaxy A36 5g</h3>
+    <p>$418,66</p>
+    <button onclick="agregarAlCarrito('samsung galaxy A36 5g', 418.66)">Agregar</button>
+  </div>
+</hr>
+
+<div class="producto">
+  <img src="https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-13-pro-max-silver-select?wid=470&hei=556&fmt=png-alpha&.v=1645552346275" alt="iPhone 13 Pro Max 128GB" class="img-producto">
+  <h3>iPhone 13 Pro Max - 128 GB</h3>
+  <p>$570</p>
+  <button onclick="agregarAlCarrito('iPhone 13 Pro Max - 128 GB', 570)">Agregar</button>
+</div>
+
+<div class="producto">
+  <img src="https://tienda.movistar.com.ec/media/catalog/product/cache/d730591e49ae7d4a1adb9133c8cae915/i/p/iphone-14-128gb-azul-doble-movistar_g14kz32sjmisauj2.png" alt="iPhone 14 128GB" class="img-producto">
+  <h3>iPhone 14 - 128 GB</h3>
+  <p>$469</p>
+  <button onclick="agregarAlCarrito('iPhone 14 - 128 GB', 469)">Agregar</button>
+</div>
+
+<div class="producto">
+  <img src="https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-15-pro-max-blacktitanium-select?wid=470&hei=556&fmt=png-alpha&.v=1692845702708" alt="iPhone 15 Pro Max 256GB" class="img-producto">
+  <h3>iPhone 15 Pro Max - 256 GB</h3>
+  <p>$895</p>
+  <button onclick="agregarAlCarrito('iPhone 15 Pro Max - 256 GB', 895)">Agregar</button>
+</div>
+
+<div class="producto">
+  <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTCVaiuo1zrDh8Lu_BnSpqiF2s3JVK9SwOMrel9_WdK2cyB844drZ9kD2OTpTifZZzP9mD2Ng__TkCX-OLLYcVQhp4441jLepfftmQ0GIJMF1OfLxdsHrfuJaaMjlTgNdh3IQ&usqp=CAc" alt="iPhone 16 Pro 128GB" class="img-producto">
+  <h3>iPhone 16 Pro - 128 GB</h3>
+  <p>$879</p>
+  <button onclick="agregarAlCarrito('iPhone 16 Pro - 128 GB', 879)">Agregar</button>
+</div>
+
+<div class="producto">
+  <img src="data:image/jpeg;base64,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" alt="iPhone 16 Pro Max 256GB" class="img-producto">
+  <h3>iPhone 16 Pro Max - 256 GB</h3>
+  <p>$1000</p>
+  <button onclick="agregarAlCarrito('iPhone 16 Pro Max - 256 GB', 1000)">Agregar</button>
+</div>
+<!-- JAVASCRIPT -->
+<script src="carrito.js"></script>
+
+</body>
+</html>
+
